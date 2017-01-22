@@ -3,7 +3,7 @@ Die externen Bibliotheken wurde mit Maven gepflegt und eingelesen. Somit gewähr
 
 Zusätzlich wurde zu Maven eine https://bscw.tbz.ch/bscw/bscw.cgi/d22155429/Maven_Dokumentation.pdf[Anleitung] von Herrn Meier geschrieben.
 
-### Junit 4.12
+### https://mvnrepository.com/artifact/junit/junit[Junit 4.12]
 Eine Bibliothek die uns das Whitebox-Testing ermöglicht.
 https://mvnrepository.com/artifact/junit/junit[Download]
 
