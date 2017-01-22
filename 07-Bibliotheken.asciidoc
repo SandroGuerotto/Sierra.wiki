@@ -1,6 +1,8 @@
 ## Maven
 Die externen Bibliotheken wurde mit Maven gepflegt und eingelesen. Somit gewährleisteten wir eine ständige Aufrechterhaltung der aktuellsten Version über alle Teammitglieder. Auch den unnötig grösseren Datenumfang auf Github konnten wir uns so ersparen.
 
-Zusätzlich wurde zu Maven eine Anleitung von Herrn Meier geschrieben:
-https://bscw.tbz.ch/bscw/bscw.cgi/d22155429/Maven_Dokumentation.pdf[Maven Anleitung]
+Zusätzlich wurde zu Maven eine https://bscw.tbz.ch/bscw/bscw.cgi/d22155429/Maven_Dokumentation.pdf[Anleitung]von Herrn Meier geschrieben.
+
+
+
 
