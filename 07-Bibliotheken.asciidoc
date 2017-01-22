@@ -6,16 +6,23 @@ Zusätzlich wurde zu Maven eine https://bscw.tbz.ch/bscw/bscw.cgi/d22155429/Mave
 ### Junit 4.12
 
 https://mvnrepository.com/artifact/junit/junit[Download]
+
 ### JFoenix 1.0.0
 
 https://maven2repo.com/com.jfoenix/jfoenix/1.0.0/jar[Download]
+
 ### FontAwesomeFX 8.9
 
 https://bintray.com/jerady/maven/FontAwesomeFX[Download]
+
 ### Jfxtras-labs 8.0-r5
 
-[Download]
+https://mvnrepository.com/artifact/org.jfxtras/jfxtras-labs[Download]
+
 ### ITextPDF 5.5.10
 
-[Download]
+https://mvnrepository.com/artifact/com.itextpdf/itextpdf[Download]
+
 ### MySQL-Connector-java 6.0.5
+
+https://mvnrepository.com/artifact/mysql/mysql-connector-java[Download]
