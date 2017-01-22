@@ -1,8 +1,16 @@
 ## Maven
 Die externen Bibliotheken wurde mit Maven gepflegt und eingelesen. Somit gewährleisteten wir eine ständige Aufrechterhaltung der aktuellsten Version über alle Teammitglieder. Auch den unnötig grösseren Datenumfang auf Github konnten wir uns so ersparen.
 
-Zusätzlich wurde zu Maven eine https://bscw.tbz.ch/bscw/bscw.cgi/d22155429/Maven_Dokumentation.pdf[Anleitung]von Herrn Meier geschrieben.
+Zusätzlich wurde zu Maven eine https://bscw.tbz.ch/bscw/bscw.cgi/d22155429/Maven_Dokumentation.pdf[Anleitung] von Herrn Meier geschrieben.
 
+### Junit 4.12
 
+### JFoenix 1.0.0
 
+### FontAwesomeFX 8.9
 
+### Jfxtras-labs 8.0-r5
+
+### ITextPDF 5.5.10
+
+### MySQL-Connector-java 6.0.5
