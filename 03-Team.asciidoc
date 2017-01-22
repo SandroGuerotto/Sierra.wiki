@@ -1,0 +1,26 @@
+## Team
+Das Team besteht aus 4 Software-Entwicklern und einem Produkt-Owner. Die Rollenverteilung orientiert sich am Scrum-Vorgehen und 3 Layern. (Daten-Layer, Business-Layer & GUI-Layer)
+
+== Produkt Owner
+[width="100%" frame="none" grid="none"]
+|====================
+| Vor/-Nachname|  André Frey
+| Beruf| TBZ-Lehrer
+| Funktion | André Frei ist in diesem Projekt der Product Owner und somit unser Auftraggeber. 
+|====================
+
+== Scrum Master
+[width="100%" frame="none" grid="none"]
+|====================
+| Vor/-Nachname|  Burim Cakolli
+| Layerzuteilung | Model/Data
+| Funktion | Burim Cakolli übernimmt die Aufgabe des Scrum-Masters und leitet somit die Meetings sowie die Aufgabenverteilungen.Die Datenhaltung respektive Speicherung erfolgt ebenfalls in seiner Verantwortung. Somit stellt er Funktionen für den Datenbankzugang zur Verfügung. Sein Beitrag zur Software-Architektur ist ebenfalls von Bedeutung.
+|====================
+
+== Team-Mitglieder 
+[width="100%" frame="none" grid="none"]
+|====================
+| Vor/-Nachname|  Tim Meier
+| Layerzuteilung | Model/Data
+| Funktion | 
+|====================
