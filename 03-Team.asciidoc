@@ -29,5 +29,12 @@ Das Team besteht aus 4 Software-Entwicklern und einem Produkt-Owner. Die Rollenv
 |====================
 | Vor/-Nachname|  Sandro Guerotto
 | Layerzuteilung | GUI
-| Funktion | Sandro Guerotto ist eine Implementationsmaschine und ist somit für den Prototypen zuständig. Er konzentriert sich hauptsächlich auf die reibungslose Darstellung des Produkts beziehungsweise der Software. Zusätzlich prüft er Formalitäten und Designtechnische Aspekte in allen Dokumenten.
+| Funktion | Sandro Guerotto ist eine Implementationsmaschine und ist somit für den Prototypen zuständig. Er konzentriert sich hauptsächlich auf die reibungslose Darstellung des Produkts beziehungsweise der Software (Was für den Kunden sichtbar ist). Zusätzlich prüft er Formalitäten und Designtechnische Aspekte in allen Dokumenten.
+|====================
+
+[width="100%" frame="none" grid="none"]
+|====================
+| Vor/-Nachname|  Toshiki Hennig
+| Layerzuteilung | GUI
+| Funktion | Toshiki Hennig unterstützt das Model Team sowie das GUI-Team. Er bietet dem Modelteam angefertigte GUI-Formulare um die benötigten Stammdaten einzulesen und zu pflegen. (Personen, Klassen, Schulfächer etc.) Zusätzlich übernimmt er eine Teilverantwortung im Bezug auf die zu fertigstellenden Dokumente. 
 |====================
