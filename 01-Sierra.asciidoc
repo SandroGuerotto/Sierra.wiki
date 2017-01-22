@@ -1,3 +1,5 @@
+
+
 ## Beschreibung
 Sierra ist eine Desktop-Applikation entwickelt mit der Programmiersprache Java. Sierra ist ein zentrales "Aufgabentool" welches für Schüler & Schülerinnen in Sekundarschulen gedacht ist. Sierra ersetzt das veraltete Aufgabenheft beziehungsweise das gesamte Kontaktheft. Sekundarschulen können Ihre Personendaten erfassen, verwalten und nach Schulklassen-Struktur ordnen. Der Lehrperson ist es möglich Hausaufgaben zu erfassen, Absenzen/Jokertage zu bestätigen und vom Stundenplan abweichende Aktivitäten einzutragen. Die Schüler verfügen somit über eine Live-Übersicht der zu erledigenden Aufgaben.
 
