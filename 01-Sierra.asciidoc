@@ -4,4 +4,4 @@ Sierra ist eine Desktop-Applikation entwickelt mit der Programmiersprache Java. 
 ## TBZ Modul 306
 Das Modul 306 mit der Bezeichnung «Projektmanagement» zielt auf die Erlernung der klassischen Projektmanagementmethoden im Bereich Applikationsentwicklung. Da jedoch die klassischen Vorgehensweisen teils in der Applikationsentwicklung veraltet sind, entschieden wir gemeinsam in der Klasse das Modul auf die agile Softwareentwicklung weiter auszubauen. Hierfür implementieren wir das Vorgehensmodell namens Scrum mit in das Modul 306. Ziel ist es, nebst der Erlernung der Standardmethoden, zusätzlich ein grosses Projekt im Team auf die Beine zu stellen (Prototyp). Wir als Klasse einigten uns auch auf eine gemeinsame Thematik betitelt mit «Verwaltung». Die genaue Projektidee soll von jedem Team selbst durchdacht und entwickelt werden.
 
-* https://bscw.tbz.ch/bscw/bscw.cgi/d22155209/[Zusätzliche Dokumente]
+https://bscw.tbz.ch/bscw/bscw.cgi/d22155209/[Zusätzliche Dokumente]
