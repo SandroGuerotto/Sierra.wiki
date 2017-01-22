@@ -1,2 +1,5 @@
 ## Problemstellung
 In der Schweiz und vielen anderen Ländern schreiben die Lehrpersonen von Schulen die Hausauf-gaben der Schüler noch auf eine sogenannte «Aufgabentafel». Die Schüler müssen die schon vom Lehrer aufgeschriebenen Informationen noch in Ihre «Agenda» übertragen. Dies ist sehr aufwen-dig, da die Informationen bei einer Klasse von 20 Schülern und einer Lehrperson ganze 20 Mal auf-geschrieben werden muss. Multipliziert man dies mit der Lehreranzahl und den vielen Aufgaben merkt man schnell wie ineffizient dieses Vorgehen doch ist.
+
+## Lösungsansatz
+Um diesem ineffizientem Vorgehen ein Ende zu setzen werden wir ein zentrales Aufgabentool entwickeln. In diesem Tool sind alle Informationen bezüglich der geplanten Stunden und Events ersichtlich. Die Lehrpersonen verfügen über die Möglichkeit die Aufgaben einer Klasse direkt im Tool zu erfassen und einer Schulstunde zuzuweisen. Diese Informationen werden anschliessend den Schülern als eine Liste «Zu erledigende Aufgaben» aufgelistet.
