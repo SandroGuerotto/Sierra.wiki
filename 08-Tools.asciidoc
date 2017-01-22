@@ -1,0 +1,11 @@
+## Targetprocess
+Um die agilen Projektmanagementmethoden erfolgreich dokumentieren und planen zu können, nutzten wir das Tool "Targetprocess". Mit dem Tool konnten wir auch schon vorigen Modul gute Erfahrungen sammeln.
+
+## Dropbox
+Um die Dateien untereinander auszutauschen nutzten wir einen gemeinsamen Dropbox-Ordner.
+
+## Eclipse & IntelliJ
+Für die Implementation nutzten wir Eclipse und IntelliJ.
+
+## MySQL 
+Für die Datenbank nutzten wir einen Datenbankserver von Burim Cakolli welcher mit MySQL betrieben wird.
