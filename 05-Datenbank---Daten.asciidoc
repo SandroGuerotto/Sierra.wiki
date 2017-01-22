@@ -1,0 +1,4 @@
+## Datenbank-Aufbau
+Die Datenbank wird bislang noch nicht von der Applikation effektiv genutzt, jedoch wurde die Datenbank für Erweiterungsarbeiten schon vorgefertigt inklusive deren Verbindung mit der Applikation.
+
+* https://bscw.tbz.ch/bscw/bscw.cgi/d22155355/SierraDB_ERM_MySQLWorkbench_V1.png[ERM SierraDB]
