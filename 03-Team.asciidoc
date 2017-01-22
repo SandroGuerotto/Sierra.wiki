@@ -4,7 +4,7 @@ Das Team besteht aus 4 Software-Entwicklern und einem Produkt-Owner. Die Rollenv
 == Produkt Owner
 [width="100%" frame="none" grid="none"]
 |====================
-| Vor/-Nachname|  André Frey
+| Vor/-Nachname|  ### André Frey
 | Beruf| TBZ-Lehrer
 | Funktion | André Frei ist in diesem Projekt der Product Owner und somit unser Auftraggeber. 
 |====================
