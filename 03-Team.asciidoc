@@ -22,5 +22,5 @@ Das Team besteht aus 4 Software-Entwicklern und einem Produkt-Owner. Die Rollenv
 |====================
 | Vor/-Nachname|  Tim Meier
 | Layerzuteilung | Model/Data
-| Funktion | 
+| Funktion | Tim Meier übernimmt die Verantwortung der Dokument-Vollständigkeit welche laut Userstories vom Product-Owner erledigt werden müssen. Zusätzlich beschäftigt er sich intensiv mit den Unterschieden von klassischen Projektmanagementmethoden und agilen Projektmanagementmethoden. Somit ist er die zentrale Anlaufstelle des Teams in Fragen bezüglich der mündlichen Modulprüfung. Zusätzlich stellt er Anleitungen/Entwürfe zur Implementationsweise der Applikation zur Verfügung und bringt zahlreiche Ideen mit ein. 
 |====================
