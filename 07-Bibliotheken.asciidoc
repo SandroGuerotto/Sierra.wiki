@@ -4,25 +4,25 @@ Die externen Bibliotheken wurde mit Maven gepflegt und eingelesen. Somit gewähr
 Zusätzlich wurde zu Maven eine https://bscw.tbz.ch/bscw/bscw.cgi/d22155429/Maven_Dokumentation.pdf[Anleitung] von Herrn Meier geschrieben.
 
 ### Junit 4.12
-
+Eine Bibliothek die uns das Whitebox-Testing ermöglicht.
 https://mvnrepository.com/artifact/junit/junit[Download]
 
 ### JFoenix 1.0.0
-
+Eine Bibliothek welche über vielerlei nützliche und schöne GUI-Elemente verfügt.
 https://maven2repo.com/com.jfoenix/jfoenix/1.0.0/jar[Download]
 
 ### FontAwesomeFX 8.9
-
+Eine Bibliothek die zahlreiche Icons & Symbole zur Verfügung stellt für das GUI.
 https://bintray.com/jerady/maven/FontAwesomeFX[Download]
 
 ### Jfxtras-labs 8.0-r5
-
+Eine Bibliothek die zusätzliche Komponenten anbietet, welche JavaFX nicht schon selbst beinhaltet.
 https://mvnrepository.com/artifact/org.jfxtras/jfxtras-labs[Download]
 
 ### ITextPDF 5.5.10
-
+Eine Bibliothek um PDF-Dateien zu kreieren/verwalten.
 https://mvnrepository.com/artifact/com.itextpdf/itextpdf[Download]
 
 ### MySQL-Connector-java 6.0.5
-
+Eine Bibliothek um SQL-Abfragen auf eine Datenbank ausführen zu können.
 https://mvnrepository.com/artifact/mysql/mysql-connector-java[Download]
