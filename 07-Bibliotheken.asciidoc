@@ -4,19 +4,19 @@ Die externen Bibliotheken wurde mit Maven gepflegt und eingelesen. Somit gewähr
 Zusätzlich wurde zu Maven eine https://bscw.tbz.ch/bscw/bscw.cgi/d22155429/Maven_Dokumentation.pdf[Anleitung] von Herrn Meier geschrieben.
 
 ### https://mvnrepository.com/artifact/junit/junit[Junit 4.12]
-Eine Bibliothek die uns das Whitebox-Testing ermöglicht.
+JUnit ist ein Framework zum Testen von Java-Programmen. Die Bibliothek ermöglicht automatisiertes Whitebox-Testing.
 
 ### https://maven2repo.com/com.jfoenix/jfoenix/1.0.0/jar[JFoenix 1.0.0]
-Eine Bibliothek welche über vielerlei nützliche und schöne GUI-Elemente verfügt.
+JFoenix ist eine Open source Bibliothek, die an das Google Material Design angelehnt ist. JFoenix verwendet die Standard JavaFX Komponenten. 
 
 ### https://bintray.com/jerady/maven/FontAwesomeFX[FontAwesomeFX 8.9]
-Eine Bibliothek die zahlreiche Icons & Symbole zur Verfügung stellt für das GUI.
+Eine Bibliothek die zahlreiche Icons & Symbole zur Verfügung stellt. Diese Icons und Symbole können beliebig skaliert werden und ergänzen unser Material Design.
 
 ### https://mvnrepository.com/artifact/org.jfxtras/jfxtras-labs[Jfxtras-labs 8.0-r5]
-Eine Bibliothek die zusätzliche Komponenten anbietet, welche JavaFX nicht schon selbst beinhaltet.
+JFXtras bietet zusätzliche Komponenten an, welche JavaFX nicht beinhaltet. Im Projekt wurde die Agenda, die dem Google Kalender ähnlich ist, genutzt und erweitert.
 
 ### https://mvnrepository.com/artifact/com.itextpdf/itextpdf[ITextPDF 5.5.10]
-Eine Bibliothek um PDF-Dateien zu kreieren/verwalten.
+iText ist ein Tool, das erlaubt im Programm PDF Dokumente zu erstellen und deren Funktionalität zu nutzen.
 
 ### https://mvnrepository.com/artifact/mysql/mysql-connector-java[MySQL-Connector-java 6.0.5]
 Eine Bibliothek um SQL-Abfragen auf eine Datenbank ausführen zu können.
