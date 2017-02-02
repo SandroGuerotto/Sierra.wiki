@@ -4,7 +4,7 @@ Unsere Implementation orientiert sich nach dem MVC-Prinzip und hat sich somit in
 
 * Data / Model
 * Business Logic / Controller
-* *GUI / View*
+* GUI / View
 
 ## Softwarestruktur
 ### Controller
